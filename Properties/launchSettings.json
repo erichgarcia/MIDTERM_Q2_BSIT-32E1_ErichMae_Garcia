@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "MIDTERM_Q2_BSIT-32E1_ErichMae_Garcia": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:61274;http://localhost:61275"
+    }
+  }
+}

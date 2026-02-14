@@ -1,0 +1,6 @@
+@MIDTERM_Q2_BSIT-32E1_ErichMae_Garcia_HostAddress = http://localhost:5251
+
+GET {{MIDTERM_Q2_BSIT-32E1_ErichMae_Garcia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
